@@ -25,7 +25,7 @@ function Sparkles(){
 }
 
 function Petals(){
-  const p=useMemo(()=>Array.from({length:16},(_,i)=>({l:Math.random()*100,s:8+Math.random()*10,d:Math.random()*12,t:9+Math.random()*8,c:i%3})),[]);
+  const p=useMemo(()=>Array.from({length:30},(_,i)=>({l:Math.random()*100,s:8+Math.random()*10,d:Math.random()*12,t:9+Math.random()*8,c:i%3})),[]);
   return <div className="petals">{p.map((x,i)=><b key={i} className={'petal c'+x.c} style={{left:x.l+'%',width:x.s,height:x.s*1.4,animationDelay:-x.d+'s',animationDuration:x.t+'s'}}/>)}</div>;
 }
 
